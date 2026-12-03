@@ -478,6 +478,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,AU_Eastern,3
 2026-11-08,AU_Eastern,3
 2026-11-15,AU_Eastern,5
+2026-11-22,AU_Eastern,4
+2026-11-29,AU_Eastern,6
 2021-06-06,AU_Rosedale,0
 2021-06-13,AU_Rosedale,0
 2021-06-20,AU_Rosedale,0
@@ -763,6 +765,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,AU_Rosedale,1
 2026-11-08,AU_Rosedale,1
 2026-11-15,AU_Rosedale,1
+2026-11-22,AU_Rosedale,1
+2026-11-29,AU_Rosedale,1
 2021-06-06,AU_SouthWestern,1
 2021-06-13,AU_SouthWestern,1
 2021-06-20,AU_SouthWestern,0
@@ -1048,6 +1052,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,AU_SouthWestern,0
 2026-11-08,AU_SouthWestern,0
 2026-11-15,AU_SouthWestern,1
+2026-11-22,AU_SouthWestern,0
+2026-11-29,AU_SouthWestern,0
 2021-06-06,WG_MoaPoint,0
 2021-06-13,WG_MoaPoint,0
 2021-06-20,WG_MoaPoint,0
@@ -1333,6 +1339,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,WG_MoaPoint,1
 2026-11-08,WG_MoaPoint,1
 2026-11-15,WG_MoaPoint,1
+2026-11-22,WG_MoaPoint,1
+2026-11-29,WG_MoaPoint,1
 2021-06-06,BP_Rotorua,0
 2021-06-13,BP_Rotorua,0
 2021-06-20,BP_Rotorua,0
@@ -1618,6 +1626,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,BP_Rotorua,0
 2026-11-08,BP_Rotorua,0
 2026-11-15,BP_Rotorua,0
+2026-11-22,BP_Rotorua,0
+2026-11-29,BP_Rotorua,0
 2021-06-06,CA_Christchurch,0
 2021-06-13,CA_Christchurch,0
 2021-06-20,CA_Christchurch,0
@@ -1903,6 +1913,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,CA_Christchurch,1
 2026-11-08,CA_Christchurch,2
 2026-11-15,CA_Christchurch,1
+2026-11-22,CA_Christchurch,2
+2026-11-29,CA_Christchurch,2
 2021-06-06,OT_DunedinTahuna,0
 2021-06-13,OT_DunedinTahuna,0
 2021-06-20,OT_DunedinTahuna,0
@@ -2188,6 +2200,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,OT_DunedinTahuna,0
 2026-11-08,OT_DunedinTahuna,0
 2026-11-15,OT_DunedinTahuna,0
+2026-11-22,OT_DunedinTahuna,0
+2026-11-29,OT_DunedinTahuna,1
 2021-06-06,OT_Queenstown,0
 2021-06-13,OT_Queenstown,0
 2021-06-20,OT_Queenstown,0
@@ -2473,6 +2487,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,OT_Queenstown,0
 2026-11-08,OT_Queenstown,0
 2026-11-15,OT_Queenstown,0
+2026-11-22,OT_Queenstown,0
+2026-11-29,OT_Queenstown,0
 2021-06-06,WG_Porirua,0
 2021-06-13,WG_Porirua,0
 2021-06-20,WG_Porirua,0
@@ -2758,6 +2774,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,WG_Porirua,0
 2026-11-08,WG_Porirua,0
 2026-11-15,WG_Porirua,0
+2026-11-22,WG_Porirua,0
+2026-11-29,WG_Porirua,0
 2021-06-06,WG_Seaview,0
 2021-06-13,WG_Seaview,0
 2021-06-20,WG_Seaview,0
@@ -3043,6 +3061,8 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,WG_Seaview,1
 2026-11-08,WG_Seaview,1
 2026-11-15,WG_Seaview,0
+2026-11-22,WG_Seaview,1
+2026-11-29,WG_Seaview,2
 2025-02-23,AU_Central,7
 2025-03-02,AU_Central,7
 2025-03-09,AU_Central,5
@@ -3134,3 +3154,5 @@ week_end_date,SampleLocation,case_7d_avg
 2026-11-01,AU_Central,1
 2026-11-08,AU_Central,1
 2026-11-15,AU_Central,2
+2026-11-22,AU_Central,3
+2026-11-29,AU_Central,3
