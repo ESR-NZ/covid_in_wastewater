@@ -336,6 +336,10 @@ AU_Central,13180,2026-11-16,Detected,1944907
 AU_Central,17463,2026-11-18,Detected,4357600
 AU_Central,25400,2026-11-23,Detected,4403069
 AU_Central,14445,2026-11-25,Detected,2387231
+AU_Central,24954,2026-11-30,Detected,3916827
+AU_Central,26870,2026-12-02,Detected,4440800
+AU_Central,28765,2026-12-07,Detected,4439672
+AU_Central,47020,2026-12-09,Detected,7293473
 AU_ClarksBeach,0,2021-09-15,Not detected,0
 AU_ClarksBeach,0,2021-09-22,Not detected,0
 AU_ClarksBeach,0,2021-09-29,Not detected,0
@@ -891,6 +895,10 @@ AU_Eastern,12579,2026-11-16,Detected,1919573
 AU_Eastern,10815,2026-11-18,Detected,2989202
 AU_Eastern,5305,2026-11-23,Detected,1466270
 AU_Eastern,14087,2026-11-25,Detected,3893563
+AU_Eastern,9757,2026-11-30,Detected,2696777
+AU_Eastern,21146,2026-12-02,Detected,5844630
+AU_Eastern,13575,2026-12-07,Detected,3752050
+AU_Eastern,25481,2026-12-09,Detected,7042798
 AU_Helensville,0,2021-08-17,Not detected,0
 AU_Helensville,0,2021-09-14,Not detected,0
 AU_Helensville,0,2021-09-16,Not detected,0
@@ -1427,6 +1435,10 @@ AU_Mangere,19170,2026-11-16,Detected,4401515
 AU_Mangere,13222,2026-11-18,Detected,3035828
 AU_Mangere,12026,2026-11-23,Detected,2761221
 AU_Mangere,18755,2026-11-25,Detected,4306229
+AU_Mangere,23551,2026-11-30,Detected,5407411
+AU_Mangere,22930,2026-12-02,Detected,5264827
+AU_Mangere,29927,2026-12-07,Detected,6871369
+AU_Mangere,33654,2026-12-09,Detected,7727104
 AU_Omaha,0,2021-08-20,Not detected,0
 AU_Omaha,0,2021-08-24,Not detected,0
 AU_Omaha,0,2021-09-16,Not detected,0
@@ -2091,7 +2103,7 @@ AU_Rosedale,10973,2026-07-06,Detected,2613585
 AU_Rosedale,7195,2026-07-08,Detected,1713729
 AU_Rosedale,3616,2026-07-13,Detected,782653
 AU_Rosedale,6898,2026-07-15,Detected,1520549
-AU_Rosedale,7020,2026-07-20,Detected,1482536
+AU_Rosedale,7020,2026-07-20,Detected,99713
 AU_Rosedale,12843,2026-07-22,Detected,2778529
 AU_Rosedale,2321,2026-07-27,Detected,552823
 AU_Rosedale,17541,2026-07-29,Detected,4177973
@@ -2127,6 +2139,9 @@ AU_Rosedale,10735,2026-11-16,Detected,2556898
 AU_Rosedale,17832,2026-11-18,Detected,4247285
 AU_Rosedale,23064,2026-11-24,Detected,5493460
 AU_Rosedale,24615,2026-11-25,Detected,5862882
+AU_Rosedale,32694,2026-11-30,Detected,7787165
+AU_Rosedale,19244,2026-12-07,Detected,4583600
+AU_Rosedale,67952,2026-12-09,Detected,16185033
 AU_SnellsAlgies,0,2021-08-21,Not detected,0
 AU_SnellsAlgies,0,2021-08-22,Not detected,0
 AU_SnellsAlgies,0,2021-08-24,Not detected,0
@@ -2723,6 +2738,10 @@ AU_SouthWestern,4590,2026-11-16,Detected,1089933
 AU_SouthWestern,11068,2026-11-18,Detected,2628188
 AU_SouthWestern,8128,2026-11-23,Detected,1930061
 AU_SouthWestern,11265,2026-11-25,Detected,2674968
+AU_SouthWestern,11213,2026-11-30,Detected,2662620
+AU_SouthWestern,6403,2026-12-02,Detected,1520445
+AU_SouthWestern,10447,2026-12-07,Detected,2480727
+AU_SouthWestern,18925,2026-12-09,Detected,4493898
 AU_Waiuku,0,2021-09-15,Not detected,0
 AU_Waiuku,0,2021-09-22,Not detected,0
 AU_Waiuku,0,2021-09-29,Not detected,0
@@ -4263,6 +4282,10 @@ BP_Rotorua,5540,2026-11-16,Detected,1657868
 BP_Rotorua,8663,2026-11-18,Detected,2592439
 BP_Rotorua,6698,2026-11-23,Detected,2004404
 BP_Rotorua,6817,2026-11-25,Detected,2040016
+BP_Rotorua,6043,2026-11-30,Detected,1808393
+BP_Rotorua,1926,2026-12-02,Detected,576363
+BP_Rotorua,17240,2026-12-07,Detected,5159143
+BP_Rotorua,7310,2026-12-09,Detected,2187548
 BP_Tauranga,0,2021-08-10,Not detected,0
 BP_Tauranga,0,2021-08-11,Not detected,0
 BP_Tauranga,0,2021-08-17,Not detected,0
@@ -5841,7 +5864,7 @@ CA_Christchurch,5496,2025-05-05,Detected,3281518
 CA_Christchurch,20215,2025-05-07,Detected,11216754
 CA_Christchurch,5047,2025-05-13,Detected,2517424
 CA_Christchurch,6939,2025-05-14,Detected,3377765
-CA_Christchurch,8308,2025-05-21,Detected,3847538
+CA_Christchurch,8308,2025-05-21,Detected,3847539
 CA_Christchurch,12123,2025-05-22,Detected,5551464
 CA_Christchurch,7871,2025-05-27,Detected,3572629
 CA_Christchurch,8931,2025-05-29,Detected,4251476
@@ -5990,6 +6013,10 @@ CA_Christchurch,12064,2026-11-16,Detected,5158933
 CA_Christchurch,10937,2026-11-18,Detected,4851718
 CA_Christchurch,13415,2026-11-24,Detected,5776141
 CA_Christchurch,6655,2026-11-25,Detected,2782332
+CA_Christchurch,3051,2026-11-30,Detected,1354892
+CA_Christchurch,11815,2026-12-02,Detected,5168356
+CA_Christchurch,12181,2026-12-07,Detected,4995153
+CA_Christchurch,13707,2026-12-09,Detected,5576502
 CA_HanmerSprings,0,2021-08-26,Not detected,0
 CA_HanmerSprings,0,2021-09-01,Not detected,0
 CA_HanmerSprings,0,2022-01-31,Not detected,0
@@ -12523,6 +12550,10 @@ OT_DunedinTahuna,500,2026-11-16,Detected,116071
 OT_DunedinTahuna,5767,2026-11-19,Detected,1338767
 OT_DunedinTahuna,6887,2026-11-23,Detected,1598767
 OT_DunedinTahuna,500,2026-11-26,Detected,116071
+OT_DunedinTahuna,2565,2026-11-30,Detected,595446
+OT_DunedinTahuna,1244,2026-12-03,Detected,288785
+OT_DunedinTahuna,1199,2026-12-07,Detected,278339
+OT_DunedinTahuna,1258,2026-12-10,Detected,292035
 OT_GreenIsland,0,2021-08-23,Not detected,0
 OT_GreenIsland,0,2021-08-27,Not detected,0
 OT_GreenIsland,0,2021-08-30,Not detected,0
@@ -13628,6 +13659,10 @@ OT_Queenstown,3431,2026-11-17,Detected,1193559
 OT_Queenstown,5047,2026-11-19,Detected,1767711
 OT_Queenstown,31476,2026-11-24,Detected,6953048
 OT_Queenstown,8149,2026-11-26,Detected,1800114
+OT_Queenstown,7120,2026-12-01,Detected,1572808
+OT_Queenstown,9836,2026-12-03,Detected,2172772
+OT_Queenstown,26527,2026-12-08,Detected,11576382
+OT_Queenstown,13920,2026-12-10,Detected,7628856
 OT_Wanaka,0,2021-08-20,Not detected,0
 OT_Wanaka,0,2021-08-27,Not detected,0
 OT_Wanaka,0,2021-09-16,Not detected,0
@@ -17114,6 +17149,10 @@ WG_MoaPoint,6961,2026-11-16,Detected,2912474
 WG_MoaPoint,6950,2026-11-18,Detected,2907871
 WG_MoaPoint,8903,2026-11-23,Detected,3725004
 WG_MoaPoint,15086,2026-11-25,Detected,6311964
+WG_MoaPoint,9773,2026-11-30,Detected,4089011
+WG_MoaPoint,5237,2026-12-02,Detected,2191154
+WG_MoaPoint,15086,2026-12-07,Detected,6311964
+WG_MoaPoint,18728,2026-12-09,Detected,7835772
 WG_Otaki,0,2021-08-23,Not detected,0
 WG_Otaki,0,2021-08-26,Not detected,0
 WG_Otaki,0,2021-08-31,Not detected,0
@@ -18002,6 +18041,10 @@ WG_Porirua,19325,2026-11-16,Detected,5698828
 WG_Porirua,13502,2026-11-18,Detected,3981660
 WG_Porirua,20509,2026-11-23,Detected,6047983
 WG_Porirua,13053,2026-11-25,Detected,3849252
+WG_Porirua,10797,2026-11-30,Detected,3183971
+WG_Porirua,7483,2026-12-02,Detected,2206692
+WG_Porirua,8888,2026-12-07,Detected,2621018
+WG_Porirua,13633,2026-12-09,Detected,4020291
 WG_Seaview,0,2021-06-03,Not detected,0
 WG_Seaview,0,2021-06-08,Not detected,0
 WG_Seaview,0,2021-06-15,Not detected,0
@@ -18601,6 +18644,9 @@ WG_Seaview,22226,2026-11-16,Detected,9951231
 WG_Seaview,21044,2026-11-18,Detected,9422015
 WG_Seaview,20509,2026-11-23,Detected,9182480
 WG_Seaview,27306,2026-11-25,Detected,12225696
+WG_Seaview,11968,2026-11-30,Detected,5358424
+WG_Seaview,5104,2026-12-02,Detected,2285210
+WG_Seaview,16775,2026-12-07,Detected,7510659
 WK_Cambridge,0,2021-08-27,Not detected,0
 WK_Cambridge,0,2021-09-02,Not detected,0
 WK_Cambridge,0,2021-09-08,Not detected,0
